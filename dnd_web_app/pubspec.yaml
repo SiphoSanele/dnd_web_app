@@ -1,0 +1,21 @@
+name: dnd_web_app
+description: An absolute bare-bones web app.
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.11.5
+
+# Add regular dependencies here.
+dependencies:
+  jaspr: ^0.23.0
+  web: ^1.1.1
+
+dev_dependencies:
+  build_runner: ^2.4.15
+  build_web_compilers: ^4.1.6
+  jaspr_builder: ^0.23.1
+  lints: ^6.0.0
+
+jaspr :
+  mode : client

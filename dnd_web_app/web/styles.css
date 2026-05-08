@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+/* Base layout */
+body {
+  background: #f4f8fb;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main body */
+div {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Titles of thea pages?? dont ask */
+h1, h2, h3 {
+  text-align: center;
+  color: #1e3a8a; /* BLUEEEEEEEEEE */
+  margin-bottom: 10px;
+}
+
+p {
+  color: #333;
+  text-align: center;
+  margin: 5px 0;
+}
+
+/* Races and Classes */
+.card {
+  border: 2px solid #dbeafe;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 12px 0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.card:hover {
+  border-color: #3b82f6;
+  transform: scale(1.02);
+}
+
+.card.selected {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+/*Disabled button */
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/*Input field */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+  border-radius: 8px;
+  border: 2px solid #dbeafe;
+  font-size: 16px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Stat list */
+.stat {
+  background: #ffffff;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  padding: 8px;
+  margin: 5px 0;
+  text-align: center;
+}
+
+/*Positive modifier */
+.mod-pos {
+  color: #16a34a;
+}
+
+/*Negative modifier */
+.mod-neg {
+  color: #dc2626;
+}
